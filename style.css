@@ -1,0 +1,148 @@
+:root {
+  --main-background: #edecdf;
+  --secondary-background: #ffffff;
+  --button-background-normal: #007d79;
+  --button-background-hover: #005d5d;
+  --bs-btn--bg: #005d5d;
+  --bs-btn-active-color: #005d5d;
+}
+
+* {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: lightgrey;
+}
+
+header {
+  background-color: #007d79;
+}
+
+.contentWrapper {
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+}
+
+.companyName {
+  font-family: Verdana, sans-serif;
+  font-size: 2.3rem;
+  font-style: italic;
+  color: #ffffff;
+}
+
+.tagline {
+  font-size: 1rem;
+  font-style: italic;
+  color: #f0f7f6;
+}
+
+.overviewWord {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.row1 {
+  margin: 30px 0 30px 0;
+}
+
+.row2 {
+}
+
+.row3 {
+}
+
+.overviewDateBox {
+  cursor: pointer;
+}
+
+#addExpenseButton {
+  background-color: var(--button-background-normal);
+  color: white;
+  border-radius: 5px;
+  border: 0;
+  padding: 8px;
+}
+
+#addExpenseButton:hover {
+  background-color: var(--button-background-hover);
+}
+
+.cardIcon {
+  background-color: white;
+  width: 40px;
+}
+
+.cardTitle {
+  font-size: 16px;
+}
+
+.cardSum {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.expenseSummaryTable {
+}
+
+.expenseDetailsTable {
+}
+
+.detailsIcon {
+  width: 17px;
+}
+
+.btn-primary {
+  background-color: var(--button-background-normal);
+  box-shadow: none;
+  --bs-btn-active-bg: var(--button-background-hover);
+  --bs-btn-active-border-color: var(--button-background-hover);
+}
+
+.btn-primary:hover,
+.btn-primary:active {
+  background-color: var(--button-background-hover);
+}
+
+@media (max-width: 767px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  header {
+    height: auto;
+  }
+
+  #titleTaglineContainer {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+  }
+
+  #titleRow {
+    height: 50px;
+  }
+
+  #taglineRow {
+    justify-content: flex-start !important;
+  }
+
+  #dateBoxRow {
+    justify-content: space-between !important;
+    padding-left: 0 !important;
+  }
+
+  .card {
+    margin-bottom: 5px;
+  }
+
+  .row {
+    margin-top: 15px;
+  }
+}
